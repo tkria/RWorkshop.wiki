@@ -1,10 +1,11 @@
 Welcome to the RWorkshop wiki!
 
-Pilot group participants
+Pilot group participants:
 
+* Gail Alvares
+* Nat Eiffler
 
-Gail Alvares
-Nat Eiffler
+Maybes:
 
-Kirsten Hancock (maybe)
-Leah Cave (maybe)
+* Kirsten Hancock
+* Leah Cave
