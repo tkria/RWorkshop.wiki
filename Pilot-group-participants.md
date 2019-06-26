@@ -5,6 +5,8 @@ Pilot group participants:
 * Gail Alvares
 * Nat Eiffler
 * Joseph Kado
+* Dylan Barth
+* Wayne Soon
 
 Maybes:
 
