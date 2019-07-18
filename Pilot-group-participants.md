@@ -7,6 +7,8 @@ Pilot group participants:
 * Joseph Kado
 * Dylan Barth
 * Wayne Soon
+* Heather Roby
+*
 
 Maybes:
 
