@@ -8,7 +8,7 @@ Pilot group participants:
 * Dylan Barth
 * Wayne Soon
 * Heather Roby
-*
+* Jessica Knight
 
 Maybes:
 
